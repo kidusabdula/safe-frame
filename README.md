@@ -2,8 +2,8 @@
 
 **Fully client-side video content detection.** Upload a video (or paste a URL) and a two-tier ML cascade samples and classifies frames — entirely in your browser. You get a verdict payload, a per-frame score timeline, and a live response layer (blur, pause, hide, skip, or a composite with a calm replacement card) suitable for a kids-safety browser.
 
-🔗 **Live: [safeframe-livid.vercel.app](https://safeframe-livid.vercel.app)** — installable as a PWA; once it has run one scan online, it also works offline.
-📐 **Interactive architecture walkthrough: [/architecture](https://safeframe-livid.vercel.app/architecture)** — the design rationale as a live page, including a widget that runs the real scoring code.
+🔗 **Live: [safeframe.versalabs-studio.com](https://safeframe.versalabs-studio.com)** — installable as a PWA; once it has run one scan online, it also works offline.
+📐 **Interactive architecture walkthrough: [/architecture](https://safeframe.versalabs-studio.com/architecture)** — the design rationale as a live page, including a widget that runs the real scoring code.
 
 > **There is no server.** No database, no API routes, no telemetry, no analytics, no external inference. The deploy artifact is a static export; the only network traffic at runtime is (a) the one-time Tier-2 model download on capable devices and (b) video URLs you explicitly provide. Frames never leave the device — that isn't a limitation of the prototype, it's the point: a kids-safety browser cannot ship children's screen content to a server.
 
