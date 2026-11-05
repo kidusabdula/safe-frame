@@ -2,6 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "safeframe-livid.vercel.app"
+        }
+      ],
+      "destination": "https://safeframe.versalabs-studio.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
