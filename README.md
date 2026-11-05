@@ -58,7 +58,7 @@ There is nothing else to configure: no API keys, no environment variables, no se
 
 The build is a plain static export, so any static host works (`npx serve apps/web/out`).
 
-The live site is built by Vercel from Git: the project's Root Directory is `apps/web` with the Next.js framework preset, and Vercel installs the whole pnpm workspace, so `workspace:*` resolves. `apps/web/vercel.json` adds the two cache headers the export needs (`/sw.js` is never cached; the `/tfjs-wasm/` runtimes are immutable). A push to `main` deploys production; any other branch gets a preview deployment.
+The live site is built by Vercel from Git: the project's Root Directory is `apps/web` with the Next.js framework preset, and Vercel installs the whole pnpm workspace, so `workspace:*` resolves. `apps/web/vercel.json` adds the two cache headers the export needs (`/sw.js` is never cached; the `/tfjs-wasm/` runtimes are immutable), and 308s the old `safeframe-livid.vercel.app` host to `safeframe.versalabs-studio.com`. A push to `main` deploys production; any other branch gets a preview deployment.
 
 ## Using The App
 
