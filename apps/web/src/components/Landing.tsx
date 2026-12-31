@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { VersaLabsCredit } from "./VersaLabsCredit";
 import {
   ArrowRight,
   Braces,
@@ -244,6 +245,9 @@ export function Landing() {
       <footer className="border-t border-border py-5 text-center text-xs text-muted-foreground">
         SafeFrame — a client-side detection prototype. Your video never leaves
         this device.
+        <div className="mt-2">
+          <VersaLabsCredit />
+        </div>
       </footer>
     </div>
   );
